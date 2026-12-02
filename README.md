@@ -1,6 +1,6 @@
 ### Hi there, I'm Marius 👋
 
-- 👨‍💻 Corporate Geek, co-founder, developer of ideas💡 and blockchain projects @[HOLA-UP](https://hola-up.com) 
+- 👨‍💻 Corporate Geek, co-founder, developer of ideas💡 and blockchain projects
 - 🔗 Blockchain Developer 
 - 🛠️ Full Stack Software Developer
 - 🐍 Data Scientist, AI engineer & Python addict 
